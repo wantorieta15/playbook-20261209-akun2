@@ -8,21 +8,20 @@ and spas. Plain Python stdlib only.
 import os
 
 ENTRY = (
-    "Day 1: List 40 local salons and spas from Instagram and Google Maps. "
+    "Day 1: List 40 salons and spas from Google Maps and Instagram. "
     "Send each owner a DM with a 30-second demo video of an AI bot answering "
-    "booking questions and a screenshot of it confirming an appointment. "
-    "Cost: $0, using a free WhatsApp Business account and a 7-day free trial "
-    "of the bot tool.\n\n"
+    "booking questions and confirming an appointment. "
+    "Cost: $0 with free WhatsApp Business and a 7-day bot trial.\n\n"
     "Days 2-3: About 10 owners reply. Give each a 10-minute video call demo "
-    "on their own booking page, then offer setup for a one-time $200, paid in "
-    "full before install.\n\n"
+    "on their own booking page, showing the bot cutting no-shows with "
+    "automatic reminders. Offer setup for a one-time $200, paid in full "
+    "before install.\n\n"
     "Days 4-5: Close 5 salons at $200 each. Send each a payment link and "
     "collect the full $200 by card before any work starts. That is $1,000 in "
     "the bank by day 5.\n\n"
     "Days 6-7: Install the bot, 30 minutes per salon: hours, prices, and "
-    "booking slots. Turn it on, test one real booking per salon, and hand "
-    "over a one-page guide. Total: $1,000 collected, $0 spent, 5 paying "
-    "clients live."
+    "booking slots. Test one real booking per salon, then hand over a "
+    "one-page guide. Total: $1,000 collected, $0 spent, 5 paying clients live."
 )
 
 
